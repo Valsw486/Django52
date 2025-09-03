@@ -1,0 +1,19 @@
+{% extends 'main/layoute.html' %}
+
+{% block title %}
+    <title>Новостная страница</title>
+{% endblock %}
+
+{% block content %}
+<h1>Новостная страница</h1>
+
+{% for new in news %}
+    <div>
+       <h3>{{ new.title }}</h3>
+       <p>Автор: {{ new.author.username }}</p>
+       <p>Коротко: {{ new.short_description }}</p>
+       <p>Полная новость: {{ new.text }}</p>
+       <p>Дата публикации: {{ new.pub_date|date:"d.m.Y" }} в {{ new.pub_date|time:"H:i" }}</p>
+    </div>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,17 @@
+
+from django.shortcuts import render
+
+# Create your views here.
+from django.shortcuts import render
+
+def index(request):
+    return render(request, 'main/index.html', {'caption':"DjangoSea"})
+def new(request):
+    return render(request, 'main/new.html')
+
+def page3(request):
+    return render(request, 'main/page3.html')
+
+
+def page4(request):
+    return render(request, 'main/page4.html')
